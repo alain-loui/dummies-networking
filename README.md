@@ -47,9 +47,6 @@ This Repository demonstrate the my basic understanding on networking by setting 
 # License
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-# Cisco Networking Portifolio
-- <a href="https://www.netacad.com/profile?&tab=profile">My Profile</a>
-- <a href="https://www.netacad.com/profile?tab=transcript">My Profile</a>
 
 
 
