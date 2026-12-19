@@ -26,3 +26,5 @@ This Repository demonstrate the my basic understanding on networking by setting 
 ### 3. Furniture Room
 - Laptop
 - TV
+### Physical topology image
+- <img src="Images/PhysicalTopology.png" />
