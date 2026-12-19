@@ -17,14 +17,40 @@ This Repository demonstrate the my basic understanding on networking by setting 
 ## Physical Topology
 ### 1. Office Room
 - Office Desktop
-- Router
+- Wireless Router
 - Modem
 
-### 2. Sleeping Room
+### 2. Bedroom
 - Desktop
 
 ### 3. Furniture Room
 - Laptop
 - TV
 ### Physical topology image
-- <img src="Images/PhysicalTopology.png" />
+<img src="Images/PhysicalTopology.png" />
+### Logical topology image
+<img src="Images/LogicalTopology.png" />
+
+# how everything works form end-to-end workthrough
+1. We first setup the network devices as ISP-Cloud, Cable Splitter, Modem, Office Desktop, Bedroom Desktop, Furniture room laptop and TV
+2. we connect the ISP-Cloud to the server on the internet with straight-through cable
+3. We connect the ISP to the cable splitter (coaxial cable splitter)
+4. We connect the TV direct to the cable splitter (we turn the TV on and we see the image or data from the server on internet)
+5. we connect the cable splitter to the modem in office room with coaxial cable
+6. we connect the modem to our home router <strong>internet interface</strong> with straight-through cable
+7. We connect office desktop to the home router
+8. We configure our wireless router through our desktop browser remotely (setting password, SSID, Network Mode, Security Mode, DHCP maximum pool size or range)
+9. We connect Bedroom desktop to the wireless router with straight-through cable
+10. We connect our furniture room wirelessly to the wireless router
+11. We test with <i>skillsforall.srv</i> website that is hosted on the server
+
+# License
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+[![License: MIT](https://shields.io)](https://opensource.org)
+
+# Cisco Networking Portifolio
+- <a href="https://www.netacad.com/profile?&tab=profile">My Profile</a>
+- <a href="https://www.netacad.com/profile?tab=transcript">My Profile</a>
+
+
+
