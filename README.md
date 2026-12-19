@@ -39,7 +39,7 @@ This Repository demonstrate the my basic understanding on networking by setting 
 5. we connect the cable splitter to the modem in office room with coaxial cable
 6. we connect the modem to our home router <strong>internet interface</strong> with straight-through cable
 7. We connect office desktop to the home router
-8. We configure our wireless router through our desktop browser remotely (setting password, SSID, Network Mode, Security Mode, DHCP maximum pool size or range)
+8. We configure our wireless router through our desktop browser remotely (setting password, SSID, Network Frequency bands, Security Mode, DHCP maximum pool size or range)
 9. We connect Bedroom desktop to the wireless router with straight-through cable
 10. We connect our furniture room wirelessly to the wireless router
 11. We test with <i>skillsforall.srv</i> website that is hosted on the server
