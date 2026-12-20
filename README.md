@@ -1,6 +1,9 @@
-# home-network-setup
-Home network setup and configuration with Cisco Packet Tracer
-This Repository demonstrate the my basic understanding on networking by setting up the home network by using different devices and mediums by connecting home LAN to the ISP then to the internet
+# dummies-networking
+Beginner's Networking setup and configuration with Cisco Packet Tracer
+This Repository demonstrate the my basic understanding on networking with the usage of Cisco Packet Tracer simulation software
+It covers all the Practical courses and examples the person who want to start a networking from scratch could reference to and gain and experience the networking basics.
+
+# 1. Home Network Setup and Configuration
 
 ## Network Devices
 - ISP-Cloud
