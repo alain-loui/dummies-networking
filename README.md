@@ -58,7 +58,7 @@ It covers all the Practical courses and examples the person who want to start a 
 - Two Web servers
 - DNS Server
 ## Logical topology
-
+- <img src="Images/webClientServer.png" />
 
 # License
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
