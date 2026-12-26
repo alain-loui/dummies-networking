@@ -76,7 +76,7 @@ It covers all the Practical courses and examples the person who want to start a 
 
 <img src="Images/FTP_service_image.png" />
 
-### how topology configured
+### How this FTP is Implemented
 1. We Combine router with switch to form internet like component
 2. we configure FTP server and we enable both FTP and DNS services
 3. We connect FTP Server to the switch
