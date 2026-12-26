@@ -62,6 +62,30 @@ It covers all the Practical courses and examples the person who want to start a 
 ## Logical topology
 - <b style="color: royalblue">Clustered routes are RIP prorocol configured for allowing the externally network communication</b>
 <img src="Images/webClientServer.png" />
+<br/>
+<br/>
+
+# 3. FTP Services usage
+## network devices
+- Remote router (included in clustered devices to form internet like)
+- switch (included in clustered devices to form internet like)
+- Home wireless router to connect local/home devices wirelessly to the internet (cluster)
+## Host devices
+- Home Laptop
+## Logical Topology
+<img src="Images/FTP_service_image.png" />
+### how topology configured
+1. We Combine router with switch to form internet like component
+2. we configure FTP server and we enable both FTP and DNS services
+3. We connect FTP Server to the switch
+4. We configure the clustered Router to be DHCP Server with DNS we configured in FTP server, and we release the pool to the network where home wireless router is in
+5. We Connect the home wireless router to the DHCP Server configured router which is in cluster called internet
+6. We leave the default DHCP configuration so that the home wireless support devices can get the IP addresses automatically
+7. we test by running `ftp fpt_server_dns_name` or `ftp ftp_serser_IP_address`
+8. We fill the credentials
+9. We perform all the ftp based operations remotely from our home PC device
+
+
 
 # License
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
