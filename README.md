@@ -47,6 +47,19 @@ It covers all the Practical courses and examples the person who want to start a 
 10. We connect our furniture room wirelessly to the wireless router
 11. We test with <i>skillsforall.srv</i> website that is hosted on the server
 
+
+# Web Client and Server Integration
+## Network devices
+- Remote Router
+- Local Router
+- Two Switches
+## Host devices
+- One Laptop
+- Two Web servers
+- DNS Server
+## Logical topology
+
+
 # License
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
