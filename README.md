@@ -87,6 +87,23 @@ It covers all the Practical courses and examples the person who want to start a 
 8. We fill the credentials
 9. We perform all the ftp based operations remotely from our home PC device
 
+<br />
+<br />
+
+
+# 4. Telent and SSH
+this owkr demonstrate only the ssh enabled and being used and telnet disabled because SSH is secure. instead of using telnet you are recommended highly to use SSH because SSH it is secure especially in encrypting the exhanged data through transmission
+
+## Logical topology
+<img src="Images/Telnet_SSH.png" />
+
+## How it is configured
+1. We have the internet that is made of two routers one for suppling DHCP to the hosts devices and another for connecting the remote SSH configured router to the local network inorder to reach on each side <strong>(clustered two router to form internet like)</strong>
+2. We configure the SSH and disable the Telnet on a remote HQ router
+3. We configure the RIP protocol into all routers to their adjucent networks in order to be able to router from local network to the internet then to the remote HQ SSH configured router
+4. We connect the two client laptops to the DHCP Server router
+5. we access HQ SSH enabled router through the local laptop in cmd with `ssh -l ssh_router_username ssh_router_ip_address` then `password: ssh_router_password`
+
 
 
 # License
