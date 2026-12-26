@@ -48,6 +48,8 @@ It covers all the Practical courses and examples the person who want to start a 
 11. We test with <i>skillsforall.srv</i> website that is hosted on the server
 <br/>
 <br/>
+
+
 # 2. Web Client and Server Integration
 ## Network devices
 - Remote Router
