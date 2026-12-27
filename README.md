@@ -107,8 +107,8 @@ this owkr demonstrate only the ssh enabled and being used and telnet disabled be
 
 # Networking Basics Certificate
 
-<a href="Certificate/Networking_Basics_certificate_alain-loui-36-gmail-com_07be815f-1a1f-4851-9840-e349b09f7545.pdf">
-  <img src="Images/Networking_basics_certificate.png" />
+<a href="https://www.netacad.com/recognitions/verify/07be815f-1a1f-4851-9840-e349b09f7545">
+  <img src="Images/cisco.png" />
   <b>Certificate of Networking Basics Issued by Cisco Networking Academy</b>
 </a>
 
