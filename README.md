@@ -105,6 +105,13 @@ this owkr demonstrate only the ssh enabled and being used and telnet disabled be
 5. we access HQ SSH enabled router through the local laptop in cmd with `ssh -l ssh_router_username ssh_router_ip_address` then `password: ssh_router_password`
 
 
+# Networking Basics Certificate
+
+<a href="Certificate/Networking_Basics_certificate_alain-loui-36-gmail-com_07be815f-1a1f-4851-9840-e349b09f7545.pdf">
+  <img src="Images/Networking_basics_certificate.png" />
+  <b>Certificate of Networking Basics Issued by Cisco Networking Academy</b>
+</a>
+
 
 # License
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
